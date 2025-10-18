@@ -1,0 +1,348 @@
+body {
+    font-family: sans-serif;
+    background-color: #EAF2F5;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0px;
+    padding-left: 80px;
+    padding-right: 80px;
+    margin-top: 20px;
+    background-color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 30px;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    /* font-weight: bold; */
+    color: #333333;
+    background-color: #ffffff;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.logo:hover {
+    cursor: pointer;
+}
+
+.nav-list {
+    background-color: #ffffff;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    height: 100%;
+}
+
+.nav-list li {
+    background-color: #ffffff;
+    display: flex;
+    margin-left: 20px;
+    height: 100%;
+    flex-wrap: nowrap;
+}
+
+.nav-list li a {
+    background-color: #ffffff;
+    display: flex;
+    text-decoration: none;
+    color: #22253B;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    margin-left: 40px;
+    height: 100%;
+}
+
+.nav-list li a:hover {
+    color: #F15525;
+}
+
+.blue_let {
+    color: #38BFF2;
+}
+
+.orange_let {
+    color: #F15525;
+}
+
+.push-to-end {
+    display: flex;
+    margin-left: auto;
+    color: #22253B;
+    transition: color 0.3s ease;
+    align-items: center;
+}
+
+.push-to-end a {
+    transition: color 0.3s ease;
+    padding-right: 20px;
+    color: #22253B;
+    text-decoration: none;
+}
+
+.push-to-end a:hover {
+    cursor: pointer;
+    color: #F15525;
+    transition: color 0.3s ease;
+}
+
+.rounded-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: #38BFF2;
+    border: none;
+    border-radius: 20px; /* Закругление краев */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.rounded-button:hover {
+    background-color: #F15525;
+}
+
+.burger {
+    display: none;
+    position: absolute;
+    z-index: 2;
+    align-items: center;
+    justify-content: flex-start;
+    width: 30px;
+    height: 18px;
+    padding-left: -20px;
+    cursor: pointer;
+    z-index: 4;
+    margin-right: 50px;
+    top: 25px;
+    left: 47px;
+}
+
+.burger span {
+    height: 2px;
+    width: 90%;
+    transform: scale(1);
+    background-color: rgb(0, 0, 0);
+    transition: all 0.5s ease 0s;
+    z-index: 4;
+    min-width: 25px;
+}
+
+.burger::before, .burger::after {
+    content: '';
+    position: absolute;
+    height: 2px;
+    width: 90%;
+    background-color: #22253B;
+    transition: all 0.5s ease 0s;
+    z-index: 4;
+    min-width: 25px;
+}
+
+.burger::before {
+    top: 0;
+    z-index: 4;
+}
+
+.burger::after {
+    bottom: 0;
+    z-index: 4;
+}
+
+.burger.active span {
+    transform: scale(0);
+    z-index: 4;
+}
+
+.burger.active::before{
+    top: 50%;
+    transform: rotate(45deg) translate(0, -50%);
+    z-index: 4;
+}
+
+.burger.active::after{
+    bottom: 50%;
+    transform: rotate(-45deg) translate(0, 50%);
+    z-index: 4;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav.visible {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 40%;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 3;
+    padding: 20px;
+}
+
+.hideble {
+    display: none;
+    margin-top: 265px;
+    /* padding-bottom: 57px; */
+}
+
+.hideble li {
+    margin-bottom: 35px;
+}
+
+.hideble a {
+    padding-top: 10px;
+}
+
+@media screen and (max-width: 1000px) {
+    .header {
+        padding-right: 50px !important;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    .burger {
+        display: flex !important;
+    }
+    .nav {
+        display: none;
+    }
+    .nav-list {
+        flex-direction: column;
+        margin-top: 100px;
+    }
+    .nav-list li {
+        height: 10%;
+        
+    }
+}
+
+@media screen and (max-width: 450px){
+    .rounded-button {
+        padding: 10px 30px !important;
+    }
+}
+
+@media screen and (max-width: 340px){
+    .rounded-button {
+        padding: 10px 14px !important;
+    }
+    .header {
+        margin-left: 10px;
+        margin-right: 10px;
+        padding-right: 20px !important;
+    }
+    .nav.visible {
+        padding: 20px;
+        padding-left: 15px !important;
+    }
+}
+
+
+@media screen and (max-width: 610px){
+    .push-to-end a{
+        display: none;
+    }
+    /* .rounded-button{
+        margin-left: auto;
+    } */
+    .header {
+        padding-right: 20px !important;
+        padding-left: 20px;
+    }
+    .logo {
+        padding-right: 5px;
+        padding-left: 40px;
+    }
+    .burger {
+        top: 25px;
+        left: 20px;
+    }
+    .nav-list li a {
+        margin-left: 18px;
+    }
+    .hideble {
+        display: block;
+    }
+}
+
+/* Dropdown container */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.dropdown-trigger {
+    display: flex;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+}
+
+.user-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #22253B;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    z-index: 1000;
+    width: 150px;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 10px 15px;
+    color: #22253B;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.dropdown-item:hover {
+    background-color: #f5f5f5;
+}
+
+.logout-button {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    color: #f15525;
+}
+
+.logout-button:hover {
+    background-color: #f5f5f5;
+}

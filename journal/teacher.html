@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал преподавателя</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="header">
+        <button id="logoutBtn">Выйти</button>
+        <select id="classSelect">
+            <option value="1">1 класс</option>
+            <option value="2">2 класс</option>
+            <!-- Добавьте другие классы -->
+        </select>
+        <select id="subjectSelect">
+            <option value="math">Математика</option>
+            <option value="history">История</option>
+            <!-- Добавьте другие предметы -->
+        </select>
+        <input type="date" id="dateSelect">
+    </div>
+    <div class="journal-container">
+        <h2>Оценки: Алексей</h2>
+        <div class="period">
+            <span>Апрель 2008</span>
+            <button>Перейти</button>
+        </div>
+        <table id="journalTable">
+            <thead>
+                <tr>
+                    <th>День</th>
+                    <th>Русский язык</th>
+                    <th>Литература</th>
+                    <th>Музыка</th>
+                    <th>Обществознание</th>
+                    <th>История</th>
+                    <th>Алгебра</th>
+                    <th>Геометрия</th>
+                    <th>Информатика</th>
+                    <th>Физика</th>
+                    <th>Химия</th>
+                    <th>Биология</th>
+                    <th>География</th>
+                    <th>Физическая культура</th>
+                    <th>Труд/Технология</th>
+                    <th>ОБЖ</th>
+                    <th>Английский язык</th>
+                    <th>Немецкий язык</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><input type="text" value="2" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="2" disabled></td>
+                    <td><input type="text" value="" disabled></td>
+                    <td><input type="text" value="4" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="3" disabled></td>
+                    <td><input type="text" value="2" disabled></td>
+                    <td><input type="text" value="3" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="5" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="2" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                    <td><input type="text" value="Н" disabled></td>
+                </tr>
+                <!-- Добавьте другие дни -->
+            </tbody>
+        </table>
+        <button id="saveBtn">Сохранить изменения</button>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

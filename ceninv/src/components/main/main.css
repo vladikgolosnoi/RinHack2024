@@ -1,0 +1,13 @@
+.main__frame {
+    background-color: #ffffff !important;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 80vh;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+.main__frame-helper {
+    display: flex;
+}

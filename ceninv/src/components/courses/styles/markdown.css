@@ -1,0 +1,57 @@
+.container {
+    background-color: #ffffff !important; /* Ensure a white background */
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    min-height: 80vh; /* Minimum height, but it will grow with content */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Keep the shadow */
+    border-radius: 20px; /* Rounded corners */
+    padding: 20px; /* Add internal spacing */
+}
+
+h3 {
+    font-size: 2rem; /* Увеличенный размер шрифта */
+    color: #28a745; /* Зеленый цвет заголовка */
+    font-weight: bold; /* Полужирный текст */
+    margin-bottom: 1rem; /* Отступ снизу */
+    text-align: center; /* Выравнивание по центру */
+}
+
+
+h3 {
+    color: #28a745; /* Зеленый заголовок */
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+pre {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+code {
+    background: #f4f4f4;
+    padding: 2px 4px;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+}
+
+ul, ol {
+    margin: 1rem 0;
+    padding-left: 1.5rem;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,136 @@
+.main_section {
+    background-color: #ffffff !important;
+    margin: auto;
+    margin-top: 20px;
+    height: 80vh;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    width: 90%;
+    font-family: sans-serif;
+}
+
+.main_box {
+    display: flex; /* Добавлено для того, чтобы main_box был flex-контейнером */
+    height: 100%; /* Добавлено для того, чтобы main_box занимал всю высоту main_section */
+    padding: 0px 0px;
+}
+
+.main_box a {
+    font-size: 20px;
+    margin-right: 6px;
+}
+
+.column {
+    height: 100%; /* Добавлено для того, чтобы column занимал всю высоту main_box */
+    width: 35%; /* Добавлено для того, чтобы column был в ширину 35% от main_box */
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-right: 1.5px solid #00000075;
+}
+
+.chat_content {
+     /* Добавлено для того, чтобы chat_content занимал всю ширину column */
+    border-top-right-radius: 20px; /* Исправлено на border-top-right-radius */
+    border-bottom-right-radius: 20px; /* Исправлено на border-bottom-right-radius */
+    background-color: #e4e4e4; /* Добавлено для визуального разделения */
+    width: 100% !important;
+}
+
+.chat_list {
+    display: flex;
+    flex-direction: column;
+    width: 100% !important; /* Изменено на 100%, чтобы chat_list занимал всю ширину column */
+    height: 100%;
+    
+}
+
+.chat {
+    padding: 20px;
+    padding-left: 25px;
+    padding-top: 20px;
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.chat_title, .last_message {
+    white-space: nowrap; /* Запрещаем перенос строк */
+    overflow: hidden; /* Скрываем текст, который не помещается */
+    text-overflow: ellipsis; /* Добавляем троеточие в конце */
+}
+
+.chat h2 {
+    font-weight: normal !important;
+    margin: 0;
+    font-size: 18px;
+    transition: color 0.3s ease;
+    /* margin-bottom: 5px; */
+}
+
+.chat h2:hover {
+    color: #38BFF2;
+    transition: color 0.3s ease;
+}
+
+.chat a {
+    color: #22253B;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap; /* Запрещаем перенос строк */
+    overflow: hidden;
+    text-overflow: ellipsis
+}
+
+.highest {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 0px;
+}
+
+.selected {
+    background-color: #38BFF2;
+    color: black;
+    /* border: 1px solid black; */
+}
+
+.selected h2:hover {
+    color:black;
+}
+
+.chat_name {
+    height: 83px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    border-top-right-radius: 20px;
+}
+
+.chat_name h2 {
+
+    font-size: 17px;
+}
+
+@media screen and (max-width: 800px){
+    .main_section {
+        width: 90%; /* Уменьшаем ширину main_section на маленьких экранах */
+    }
+}
+
+@media screen and (max-width: 650px){
+    .chat h2 {
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 400px){
+    .column {
+        width: 100%;
+        border-right: none;
+    }
+    .chat_content {
+        display: none;
+    }
+    .highest {
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+    }
+}

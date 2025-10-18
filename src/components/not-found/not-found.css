@@ -1,0 +1,28 @@
+.not-found {
+    background-color: #ffffff !important;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 80vh;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    /* display: flex;
+    flex-direction: column; */
+}
+
+.not-found a{
+    margin-top: 70px;
+    padding: 30px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+.underline {
+    text-decoration: underline;
+    color: #0da4da;
+}
+
+.underline:hover {
+    cursor: pointer;
+}

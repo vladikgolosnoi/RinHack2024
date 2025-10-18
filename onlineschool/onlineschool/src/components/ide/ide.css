@@ -1,0 +1,58 @@
+.ide_section {
+    background-color: #ffffff !important;
+    margin: 20px 20px;
+    padding-bottom: 10px;
+    height: 80vh !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    font-family: sans-serif;
+    user-select: none;
+}
+
+.ide_content {
+    padding: 0px 0px;
+    /* padding-top: 10px !important;
+    padding-bottom: 10px !important; */
+    overflow: hidden;
+    height: 100% !important;
+    border-radius: 20px;
+}
+
+.floatt {
+    position: fixed;
+    bottom: 28px;
+    left: 30px;
+    /* padding: 500px 500px; */
+    background-color: white;
+    color: white;
+    z-index: 99999999999;
+    padding: 20px 25px;
+    padding-right: 80vw;
+}
+
+.floatt2 {
+    position: fixed;
+    top: 110px;
+    left: 20px;
+    /* padding: 500px 500px; */
+    background-color: rgb(255, 255, 255);
+    z-index: 999999999999;
+    padding: 8px 25px;
+    padding-right: 93vw;
+    border-top-left-radius: 30px;
+}
+
+.floatt3 {
+    position: fixed;
+    top: 110px;
+    right: 20px;
+    z-index: 99999999999999;
+    background-color: rgb(255, 255, 255);
+    padding: 8px 25px;
+    padding-right: 10vw;
+    padding-bottom: 100px;
+    border-top-right-radius: 10px;
+}
+
+@media screen and (max-width: 1920px){
+}
